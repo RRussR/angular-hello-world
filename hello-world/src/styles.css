@@ -1,0 +1,46 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway+Dots&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-wrigley-green: var(--wrigley-green);
+    --color-score-inset: var(--score-inset);
+    --color-cream: var(--cream);
+    --color-shadow: var(--shadow);
+}
+
+@layer base {
+    :root {
+        --sidebar-primary: #F57C20;
+        --sidebar-secondary: #DD5D25;
+        --sidebar-text: #4B4950;
+        --primary-text: #4B4950;
+    }
+}  
+
+@font-face {
+    font-family: 'MinecartLCD';
+    src: url('assets/fonts/minecart-lcd.regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+* {
+    font-family: "Inter", sans-serif;
+
+  }
+
+  .dot-font {
+    font-family: 'MinecartLCD', sans-serif;
+  }
+
+
+  
+  .zoom-wrapper {
+    zoom: 1;
+  }
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

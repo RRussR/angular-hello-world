@@ -1,0 +1,20 @@
+.sky {
+    background: linear-gradient(180deg,rgba(255, 255, 255, 0) 60%, rgba(45, 46, 46, .6) 99%), url("/assets/images/partly-cloudy.png") no-repeat center center, ;
+    background-size: cover;
+}
+
+.shadow-offset {
+    box-shadow: -24px 0px 0 0px var(--shadow);
+}
+
+.header-text-shadow {
+    text-shadow: -6px 3px 0px var(--shadow);
+}
+
+@media (max-width: 1180px) {
+    .scoreboard-zoom {
+     transform: scale(0.7);
+      transform-origin: bottom center;
+      display: inline-block;
+    }
+  }
